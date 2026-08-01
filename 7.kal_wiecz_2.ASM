@@ -1,5 +1,5 @@
 
- PRINT:       EQU 01D4H ; wyúwietla tekst wg (HL), + PWyúw np. CD D4 01 44
+ PRINT:       EQU 01D4H ; wy≈õwietla tekst wg (HL), + PWy≈õw np. CD D4 01 44
  KO3:         EQU 0A23h ; adres komunikatu "ERROR"
  CLR:         EQU 10h ; czyszczenie wyswietlacza
  CO:          EQU 01E0h;
